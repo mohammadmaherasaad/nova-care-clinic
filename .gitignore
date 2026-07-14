@@ -34,3 +34,18 @@ Thumbs.db
 /storage/pail
 Thumbs.db
 
+
+~$*
+*.docx
+build_full_report.py
+make_chapter5*.py
+generate_*.js
+chen_erd.*
+erd_diagram.png
+take_screenshots.mjs
+measure_performance.mjs
+Chapter5_*
+NovaCare_Full_Report.*
+ERD.md
+performance_results.md
+
