@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" fill="none">
+  <defs>
+    <linearGradient id="iconBgW" x1="5%" y1="5%" x2="95%" y2="95%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ── Icon Background ── -->
+  <rect width="100" height="100" rx="22" fill="url(#iconBgW)"/>
+
+  <!-- ── Heart (subtle background) ── -->
+  <path d="M50,84 C26,70 6,54 6,35 Q6,15 27,15 Q41,15 50,29 Q59,15 73,15 Q94,15 94,35 C94,54 74,70 50,84Z"
+    fill="white" opacity="0.18"/>
+
+  <!-- ══════════════════════════════
+       STETHOSCOPE
+  ══════════════════════════════ -->
+
+  <!-- Arch (binaural top) -->
+  <path d="M31,35 C31,20 40,16 50,16 C60,16 69,20 69,35"
+    stroke="white" stroke-width="2.8" stroke-linecap="round" fill="none" opacity="0.95"/>
+
+  <!-- Left earpiece -->
+  <circle cx="31" cy="35" r="4.5" stroke="white" stroke-width="2.5" fill="none" opacity="0.95"/>
+
+  <!-- Right earpiece -->
+  <circle cx="69" cy="35" r="4.5" stroke="white" stroke-width="2.5" fill="none" opacity="0.95"/>
+
+  <!-- Left tube -->
+  <path d="M31,40 C30,54 36,65 43,72"
+    stroke="white" stroke-width="2.8" stroke-linecap="round" fill="none" opacity="0.95"/>
+
+  <!-- Right tube -->
+  <path d="M69,40 C70,54 64,65 57,72"
+    stroke="white" stroke-width="2.8" stroke-linecap="round" fill="none" opacity="0.95"/>
+
+  <!-- Y-junction to chest piece -->
+  <path d="M43,72 C45,76 47.5,78 50,78 C52.5,78 55,76 57,72"
+    stroke="white" stroke-width="2.8" stroke-linecap="round" fill="none" opacity="0.95"/>
+
+  <!-- Chest piece outer -->
+  <circle cx="50" cy="83" r="8.5" stroke="white" stroke-width="2.6" fill="none" opacity="0.97"/>
+  <!-- Chest piece inner dot -->
+  <circle cx="50" cy="83" r="3.8" fill="white" opacity="0.90"/>
+
+  <!-- ══════════════════════════════
+       ECG / HEARTBEAT LINE
+  ══════════════════════════════ -->
+  <polyline
+    points="10,57  19,57  22,57  24,51  26,57  29,57  31,64  36,39  40,70  44,57  52,57  54,48  56,44  58,49  61,57  90,57"
+    stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ══════════════════════════════
+       TEXT (white for dark backgrounds)
+  ══════════════════════════════ -->
+  <text x="112" y="47"
+    font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+    font-weight="800" font-size="35" fill="white" letter-spacing="-0.5">Nova</text>
+
+  <text x="113" y="71"
+    font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+    font-weight="500" font-size="18" fill="rgba(255,255,255,0.65)" letter-spacing="5.5">CARE</text>
+</svg>
